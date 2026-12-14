@@ -832,7 +832,7 @@ app = Flask(__name__)
 
 SCRIPT_NAME = os.path.basename(__file__) if "__file__" in globals() else "app.py"
 
-DB_PATH = os.environ.get("DB_PATH", r"\\nas3vis\Aviation_App\data\iskrd_maintenance.db")
+DB_PATH = os.environ.get("DB_PATH", "test_iskrd_maintenance.db")
 DOCS_ROOT = os.environ.get(
     "DOCS_ROOT",
     r"\\nas3vis\multimedia\Diego\aeroplani\I-SKRD\Glasair Documents Management",
